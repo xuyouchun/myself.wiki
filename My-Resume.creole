@@ -7,7 +7,7 @@
 
 　　擅长领域：C/C#/C++
 
-　　熟悉领域：Java/Python/Object C/Go，云计算
+　　熟悉领域：Java/Python/Object C/Go，云计算，Linux内核
 
 　　近期个人作品：https://github.com/xuyouchun/april/wiki
 
