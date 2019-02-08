@@ -47,7 +47,7 @@
 
 　　在学校期间，曾经使用C语言在DOS下编写过大量图形界面的游戏，工作期间由于工作较忙，个人作品相对较少，但质量有所提高。
 
-　　近期一个主要的个人作品：https://github.com/xuyouchun/april/wiki
+　　近期个人作品：https://github.com/xuyouchun/april/wiki
 
 　　几个主要算法：https://github.com/xuyouchun/april/wiki/Algorithms
 
