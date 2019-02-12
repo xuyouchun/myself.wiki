@@ -32,12 +32,12 @@
 {{/xuyouchun/myself/raw/master/img/vbscript/0001.png|VBScript}}
 
 IDE具有提示功能：
-{{/xuyouchun/myself/raw/master/img/vbscript/0002.png|VBScript}}
+{{/xuyouchun/myself/raw/master/img/vbscript/0002.jpeg|VBScript}}
 
 IDE也具有调试功能，鼠标放到变量上会显示变量的值：
-{{/xuyouchun/myself/raw/master/img/vbscript/0003.png|VBScript}}
+{{/xuyouchun/myself/raw/master/img/vbscript/0003.jpeg|VBScript}}
 
 IDE的调试功能，鼠标选中一个表达式，也会显示该表达式的值：
-{{/xuyouchun/myself/raw/master/img/vbscript/0004.png|VBScript}}
+{{/xuyouchun/myself/raw/master/img/vbscript/0004.jpeg|VBScript}}
 
 
