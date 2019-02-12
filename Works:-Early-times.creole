@@ -14,7 +14,7 @@
 
 　　**趣味台球：**能够寻找最佳路线，模拟碰撞，加速度，算法中使用了大量物理知识。
 
-　　**坦克大战：**参考经典FC游戏机上的坦克大战，自动控制敌人的进攻。
+　　**坦克大战：**参考经典FC游戏机上的坦克大战，自动控制敌方的进攻。
 
 * **工具类**：
 
@@ -34,4 +34,35 @@
 
 ----
 
+　　坦克大战　　2002年　　Turbo C　　9000行
 
+　　这是我在学校学习C语言的过程中，作为练习开发的游戏程序，模仿游戏机上经典的坦克大战，自动控制敌方进攻。
+
+　　源代码：https://github.com/xuyouchun/skyever/tree/master/Sources/TANK
+
+{{http://s12.sinaimg.cn/large/4ccaa63bt6ce81b5dc91b&690|TANK}}
+
+{{http://s2.sinaimg.cn/large/4ccaa63bt6ce81c10cd91&690|TANK}}
+
+----
+
+　　趣味台球　　2001年　　Turbo C　　5000行
+
+　　这是我在学校学习C语言的过程中，作为练习开发的游戏程序，实现了电脑自动寻找最佳路径的搜索算法。
+
+　　源代码：https://github.com/xuyouchun/skyever/tree/master/Sources/TAB
+
+{{http://s5.sinaimg.cn/large/4ccaa63bt6ce81ead12f4&690|TAB}}
+
+----
+
+　　计算机二级考试模拟系统　　2003年　　Turbo C++　　9000行
+
+　　这是我在学校学习C++语言的过程中，作为练习开发的计算机二级模拟练习软件，在该程序中，在DOS中实现了类似Windows中的控件功能，例如按钮、文本框、滚动条、对话框、列表框、下拉列表框、菜单等。
+
+　　源代码：https://github.com/xuyouchun/skyever/tree/master/Sources/NCR2
+
+{{http://s14.sinaimg.cn/large/4ccaa63bt714a69ce454d&690|NCR2}}
+{{http://s5.sinaimg.cn/large/4ccaa63bt6ce823284bf4&690|NCR2}}
+{{http://s5.sinaimg.cn/large/4ccaa63bt6ce824476554&690|NCR2}}
+{{http://s16.sinaimg.cn/large/4ccaa63bt6ce8254e5faf&690||NCR2}}
