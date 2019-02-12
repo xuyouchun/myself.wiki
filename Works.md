@@ -9,7 +9,7 @@
 
 　　实现了支持大并发量与可扩展性的云平台，及其它若干平台的功能，包括分布式缓存、分布式数据库、分布式文件系统等，并支持故障恢复、动态压力自适应、动态部署等若干功能，支持多种服务器之间的交互方式。
 
-　　请参阅：https://github.com/xuyouchun/myself/wiki/Works:-Service-Fairy
+　　详见：https://github.com/xuyouchun/myself/wiki/Works:-Service-Fairy
 
 ----
 
@@ -19,7 +19,7 @@
 
 　　用C#语言实现了VBScript的全部语法，其中涉及到编译原理、算法与数据结构、架构等若干知识。
 
-　　请参阅：https://github.com/xuyouchun/myself/wiki/Works:-VBScript
+　　详见：https://github.com/xuyouchun/myself/wiki/Works:-VBScript
 
 ----
 
@@ -29,4 +29,4 @@
 
 　　那个时期并没有开发经验，在互联网尚未普及的时代，也没有多少资料可查阅，在不断的摸索尝试下写出的这些作品。作为一个非计算机专业的学生，这些作品也帮助我找到了第一份软件开发工作。
 
-　　请参阅：https://github.com/xuyouchun/myself/wiki/Works:-Early-times
+　　详见：https://github.com/xuyouchun/myself/wiki/Works:-Early-times
