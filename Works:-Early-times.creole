@@ -40,9 +40,9 @@
 
 　　源代码：https://github.com/xuyouchun/skyever/tree/master/Sources/TANK
 
-{{http://s12.sinaimg.cn/large/4ccaa63bt6ce81b5dc91b&690|TANK}}
+{{/xuyouchun/myself/blob/master/img/early_times/0001.jpeg|TANK}}
 
-{{http://s2.sinaimg.cn/large/4ccaa63bt6ce81c10cd91&690|TANK}}
+{{/xuyouchun/myself/blob/master/img/early_times/0002.jpeg|TANK}}
 
 ----
 
@@ -52,7 +52,7 @@
 
 　　源代码：https://github.com/xuyouchun/skyever/tree/master/Sources/TAB
 
-{{http://s5.sinaimg.cn/large/4ccaa63bt6ce81ead12f4&690|TAB}}
+{{/xuyouchun/myself/blob/master/img/early_times/0003.jpeg|TAB}}
 
 ----
 
@@ -62,7 +62,7 @@
 
 　　源代码：https://github.com/xuyouchun/skyever/tree/master/Sources/NCR2
 
-{{http://s14.sinaimg.cn/large/4ccaa63bt714a69ce454d&690|NCR2}}
-{{http://s5.sinaimg.cn/large/4ccaa63bt6ce823284bf4&690|NCR2}}
-{{http://s5.sinaimg.cn/large/4ccaa63bt6ce824476554&690|NCR2}}
-{{http://s16.sinaimg.cn/large/4ccaa63bt6ce8254e5faf&690|NCR2}}
+{{/xuyouchun/myself/blob/master/img/early_times/0004.jpeg|NCR2}}
+{{/xuyouchun/myself/blob/master/img/early_times/0005.jpeg|NCR2}}
+{{/xuyouchun/myself/blob/master/img/early_times/0006.jpeg|NCR2}}
+{{/xuyouchun/myself/blob/master/img/early_times/0007.jpeg|NCR2}}
