@@ -53,40 +53,40 @@
 {{https://github.com/xuyouchun/myself/blob/master/img/service_fairly/0002.png|Service Fairy}}
 
 使用集群管理器打开每台服务器，可以看到它的若干信息：
-{{http://s8.sinaimg.cn/large/4ccaa63bg7a27571b95c7&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0003.png|（Service Fairy）}}
 
 运行在该服务器上的所有服务，可以查看到它的运行状态，并可在该界面中方便地启用或停用服务：
-{{http://s15.sinaimg.cn/large/4ccaa63bg7a2757285a2e&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0004.png|（Service Fairy）}}
 
 打开每一个服务，可以方便地查看到它的所有接口，服务的接口提供给外界调用，可能其它的服务或集群外面的设备，比如手机或其它集群中的服务，该集群管理器也是通过调用接口与集群通信：
-{{http://s4.sinaimg.cn/large/4ccaa63bgc5896721ac93&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0005.png|（Service Fairy）}}
 
 服务的核心功能是由一组组件组成的，通过集群管理器可以查看到组成该服务的所有组件。例如用户系统就有账号管理器、状态管理器、消息管理器、通信录管理器等组成，组件是服务主要逻辑实现的地方，服务的接口通常是调用组件的功能实现的：
-{{http://s14.sinaimg.cn/large/4ccaa63bgc5896737d9cd&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0006.png|（Service Fairy）}}
 
 该云平台的一大亮点，就是可以通过集群管理器在运行时查阅到所有的数据。数据都存储于组件中，打开每个组件，可以查看到它的成员变量，方便在运行时发现问题，甚至可以在运行时修改变量的值：
-{{http://s14.sinaimg.cn/large/4ccaa63bgc5896748161d&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0007.png|（Service Fairy）}}
 
 每台服务器上运行的所有服务都共享同一个通信层，共享同一组端口，端口可以分为TCP或HTTP等，还分为单向或双向连接，双向连接用于服务器主动推送数据。端口可以在运行时随时启用或停用：
-{{http://s7.sinaimg.cn/large/4ccaa63bg7a275720d596&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0008.png|（Service Fairy）}}
 
 服务器上的文件系统也可以通过集群管理器来浏览，无需远程桌面登录到每一台服务器上查看文件：
-{{http://s16.sinaimg.cn/large/4ccaa63bgc589674ef47f&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0009.png|（Service Fairy）}}
 
 该服务器上记录的日志：
-{{http://s16.sinaimg.cn/large/4ccaa63bgc589675ead8f&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0010.png|（Service Fairy）}}
 
 该服务器的硬件及操作系统信息：
-{{http://s1.sinaimg.cn/large/4ccaa63bgc58967653410&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0011.png|（Service Fairy）}}
 
 查看或修改环境变量：
-{{http://s12.sinaimg.cn/large/4ccaa63bgc5896775dd3b&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0012.png|（Service Fairy）}}
 
 该服务器上记录的系统日志：
-{{http://s15.sinaimg.cn/large/4ccaa63bgc589677ef85e&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0013.png|（Service Fairy）}}
 
 发布新版本，云平台可以自动调度发布的过程，尽量在发布过程中不造成服务中断：
-{{http://s4.sinaimg.cn/large/4ccaa63bgc58967939dc3&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0014.png|（Service Fairy）}}
 
 该服务器上运行的所有进程，方便查看服务器资源占用情况，双击还可以看到该进程的所有线程运行情况：
-{{http://s3.sinaimg.cn/large/4ccaa63bgc58967a3b9b2&690|（Service Fairy）}}
+{{https://github.com/xuyouchun/myself/raw/master/img/service_fairly/0015.png|（Service Fairy）}}
