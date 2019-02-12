@@ -5,7 +5,9 @@
 ----
 
 　　开发时间：2009年
+
 　　相关技术：C#，编译原理，设计模式。
+
 　　代  码  量：3万余行
 
 ----
@@ -25,12 +27,17 @@
 
 * 以下是IDE的界面截图：
 
+实现了VBScript所有的内置函数，同时也支持外部导入函数：
+
 {{http://s2.sinaimg.cn/large/4ccaa63bt85ee01b648d1&690|VBScript}}
 
+IDE具有提示功能：
 {{http://s12.sinaimg.cn/large/4ccaa63bt8644e2cb11fb&690|VBScript}}
 
+IDE也具有调试功能，鼠标放到变量上会显示变量的值：
 {{http://s7.sinaimg.cn/large/4ccaa63bt8644e2cb0516&690|VBScript}}
 
+IDE的调试功能，鼠标选中一个表达式，也会显示该表达式的值：
 {{http://s14.sinaimg.cn/large/4ccaa63bt8644e65da8dd&690|VBScript}}
 
 
