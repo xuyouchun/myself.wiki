@@ -29,15 +29,15 @@
 
 实现了VBScript所有的内置函数，同时也支持外部导入函数：
 
-{{http://s2.sinaimg.cn/large/4ccaa63bt85ee01b648d1&690|VBScript}}
+{{/xuyouchun/myself/raw/master/img/vbscript/0001.png|VBScript}}
 
 IDE具有提示功能：
-{{http://s12.sinaimg.cn/large/4ccaa63bt8644e2cb11fb&690|VBScript}}
+{{/xuyouchun/myself/raw/master/img/vbscript/0002.png|VBScript}}
 
 IDE也具有调试功能，鼠标放到变量上会显示变量的值：
-{{http://s7.sinaimg.cn/large/4ccaa63bt8644e2cb0516&690|VBScript}}
+{{/xuyouchun/myself/raw/master/img/vbscript/0003.png|VBScript}}
 
 IDE的调试功能，鼠标选中一个表达式，也会显示该表达式的值：
-{{http://s14.sinaimg.cn/large/4ccaa63bt8644e65da8dd&690|VBScript}}
+{{/xuyouchun/myself/raw/master/img/vbscript/0004.png|VBScript}}
 
 
