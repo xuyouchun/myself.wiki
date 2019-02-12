@@ -30,7 +30,7 @@
 
 　　另外还有大量的小工具，例如时钟，绘图，动画鼠标（DOS图形界面）。
 
-　　早期的代码比较粗糙，皆在：https://github.com/xuyouchun/skyever/tree/master/Sources
+　　早期的代码比较粗糙：https://github.com/xuyouchun/skyever/tree/master/Sources
 
 ----
 
