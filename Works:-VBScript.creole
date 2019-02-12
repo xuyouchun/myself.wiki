@@ -1,1 +1,36 @@
-VBScript
+　　**VBScript 脚本解析引擎／脚本编辑IDE**
+
+　　实现了VBScript脚本的全部语法，包括表达式、语句、函数、类等若干功能。
+
+----
+
+　　开发时间：2009年
+　　相关技术：C#，编译原理，设计模式。
+　　代  码  量：3万余行
+
+----
+
+* 用C#语言实现了VBScript的全部语法，其中涉及到编译原理、算法与数据结构、架构等若干知识，具体如下：
+* 词法分析器及语法分析器可以正确识别脚本代码
+* 表达式支持运算符的优先级
+* 根据需要扩展了其若干语法，比如支持Dim a = 100的写法
+* 支持VBScript语句：If...Else、While、Loop...Until、Select...Case等全部的语句
+* 支持Function、Sub、Class
+* 实现了全部的VBScript标准函数，包括Eval、Execute等函数，并且支持VBScript常量
+* 实现了非常方便的VBScript代码编辑器，具有根据上下文环境自动提示的功能
+* 实现了非常方便的调试功能，当把鼠标放在变量上的时候显示变量的值
+* 具有从外部动态链接库中导入函数的功能，可以用VBScript的语法实现和动态链接库的交互，可以用C++或C#来编写供其调用的动态链接库
+
+----
+
+* 以下是IDE的界面截图：
+
+{{http://s2.sinaimg.cn/large/4ccaa63bt85ee01b648d1&690|VBScript}}
+
+{{http://s12.sinaimg.cn/large/4ccaa63bt8644e2cb11fb&690|VBScript}}
+
+{{http://s7.sinaimg.cn/large/4ccaa63bt8644e2cb0516&690|VBScript}}
+
+{{http://s14.sinaimg.cn/large/4ccaa63bt8644e65da8dd&690|VBScript}}
+
+
