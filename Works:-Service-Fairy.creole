@@ -40,9 +40,8 @@
 {{http://s6.sinaimg.cn/large/4ccaa63bgc5896702e135&690|Service Fairy}}
 
 云平台的系统服务，提供用户帐号、分布式存储、及集群外部接入等若干功能：
-{{http://s3.sinaimg.cn/large/4ccaa63bgc589670dd452&690|Service Fairy}}
-
 （系统服务尚未涉及具体的业务逻辑，另有大量与业务逻辑相关的应用服务搭建在系统服务之上）
+{{http://s3.sinaimg.cn/large/4ccaa63bgc589670dd452&690|Service Fairy}}
 
 使用集群管理器打开每台服务器，可以看到它的若干信息：
 {{http://s8.sinaimg.cn/large/4ccaa63bg7a27571b95c7&690|（Service Fairy）}}
