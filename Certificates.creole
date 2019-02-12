@@ -10,7 +10,7 @@
 
 　　2003年毕业后进入该公司，当时的水平还处于初级阶段，但由于在大学中设计了大量DOS程序，算法设计的思维能力比较强。凭一些优秀作品进入了该公司，接触了大量的新知识，进步的速度非常快，在半年之内掌握了C#、ASP.NET、HTML、Javascript、ASP、SQL-SERVER、Oracle等大量技术，并在年终被评为“最佳新人”。之后，任所在项目组的项目组长，从事鲁能发电厂业务系统的开发。
 
-{{http://s16.sinaimg.cn/large/4ccaa63bt6ce78fbcc77f&690|山东鲁能软件有限公司〜最佳新人}}
+{{/xuyouchun/myself/blob/master/img/certificates/0001.jpeg|山东鲁能软件有限公司〜最佳新人}}
 
 ----
 
@@ -18,7 +18,7 @@
 
 　　2005年底，有幸进入北京飞信项目组，接触了大量高水平的开发人员，经过两个月的努力之后，取得了非常大的进步，被评为“个人进步最快奖”。
 
-{{http://s13.sinaimg.cn/large/4ccaa63bt6ce79bc616dc&690|汇智信通：个人进步最快奖}}
+{{/xuyouchun/myself/blob/master/img/certificates/0002.jpeg|汇智信通：个人进步最快奖}}
 
 ----
 
@@ -26,6 +26,6 @@
 
 　　2007年进入北京闻言科技有限公司，任服务器端的技术主管，并在年底被评为“优秀员工”。
 
-{{http://s3.sinaimg.cn/large/4ccaa63bt6ce79f871222&690|北京闻言科技有限公司：优秀员工}}
+{{/xuyouchun/myself/blob/master/img/certificates/0003.jpeg|北京闻言科技有限公司：优秀员工}}
 
 
