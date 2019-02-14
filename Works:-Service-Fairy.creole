@@ -10,7 +10,7 @@
 
 　　相关技术：C#、Visual Studio.NET 2010、SQL-Server
 
-　　代  码  量：100余万行
+　　代  码  量：50余万行
 
 　　源码地址：https://github.com/xuyouchun/service_fairy
 
