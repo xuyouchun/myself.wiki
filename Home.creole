@@ -5,7 +5,3 @@
 **早期作品：** https://github.com/xuyouchun/myself/wiki/Works
 
 **荣誉证书：** https://github.com/xuyouchun/myself/wiki/Certificates
-
-**简历（电子版）：** https://github.com/xuyouchun/myself/blob/master/Resume/%E7%AE%80%E5%8E%86%EF%BC%88%E7%94%B5%E5%AD%90%E7%89%88%EF%BC%89.pdf
-
-**简历（打印版）：** https://github.com/xuyouchun/myself/blob/master/Resume/%E7%AE%80%E5%8E%86%EF%BC%88%E6%89%93%E5%8D%B0%E7%89%88%EF%BC%89.pdf
