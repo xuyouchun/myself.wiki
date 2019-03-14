@@ -21,7 +21,7 @@
 
 ----
 
-**工作经历**
+**工作经历**（[[详细|https://github.com/xuyouchun/myself/wiki/Work-Details]]）
 
 　　2003〜2012年，曾就职于下列公司：
 *　　山东鲁能软件：C#，MIS系统开发，工作的起步，“最佳新人”
