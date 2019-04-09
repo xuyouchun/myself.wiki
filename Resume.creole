@@ -36,6 +36,7 @@
 　　2014年至今，就职于美团网，技术专家：
 *　　美团外卖期间：外卖商家客户端（C++），外卖服务器端（Java）
 *　　美团云期间　：云主机（Python）、调度服务(Python，Go)、IAM（Go）
+*　　基础平台期间：IAM（Go），服务治理平台（C++）
 
 　　荣誉证书：https://github.com/xuyouchun/myself/wiki/Certificates
 
