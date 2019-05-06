@@ -15,7 +15,7 @@
 
 **核心能力**
 
-*　　C/C/C++ 技术专家
+*　　C/C#/C++ 技术专家
 *　　编译技术爱好者，详见：https://github.com/xuyouchun/april/wiki
 
 *　　具备大型软件系统的架构设计与开发能力
