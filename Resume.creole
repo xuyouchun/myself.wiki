@@ -9,7 +9,7 @@
 
 　　精通领域：C/C#/C++，计算机算法，数据结构，系统设计，编译原理
 
-　　擅长领域：Java/Python/Object C/Go，Web，云计算，网络技术，Linux内核
+　　擅长领域：Java/Python/Object C/Go，Web，云计算，网络，Linux内核
 
 ----
 
