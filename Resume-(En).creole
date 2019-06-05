@@ -1,9 +1,10 @@
+* **Name:** Youchun Xu 
 * **Birth:** August 1979 in Shandong province, Male.
 * **Education:** Bachelor, Jinan university, Materials Science, 1998-2003.
 * **Experience:** 15 years, Meituan Company, senior technical expert.
 * **Be proficient in:** C/C#/C++, Algorithm, Data structure, System design, Compilation principle.
 * **Be good at:** Java/Python/Object C/Go, Web, Cloud, Internet, Linux kernel.
-* **Email:** xuyc1979@qq.com
+* **Phone/Email:** 13717674043  xuyc1979@qq.com
 
 ----
 
