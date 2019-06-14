@@ -53,7 +53,9 @@
 
   A high-performance authentication service. As a core service, IAM places high demand on
 performance and availability.
+
 **Responsibilities:** System design, Project management, Development and maintenance.
+
 **Keywords:** Go language, High concurrency, High availability, Low latency, Horizontal expansion, Multi-side deployment.
 
 * **Meituan Cloud Schedule Service:**
@@ -63,7 +65,9 @@ evaluation module is completely rewritten, and the function of the resource rese
 added, so that the scheduling process can be performed concurrently. In addition, according to
 the needs of the business, several functions such as group scheduling and label management are
 realized.
+
 **Responsibilities:** System design, Project management, Development and maintenance.
+
 **Keywords:** Go language, Active and standby scheme, High concurrency, Zero faults.
 
 ----
