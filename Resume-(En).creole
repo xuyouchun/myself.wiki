@@ -39,6 +39,8 @@
 * Period of cloud service: Cloud virtual machine (Python), Scheduling service (Python, Go).
 * Period of Base platform: IAM (Go), Service communication framework (C++).
 
+**2019-now**, working for Objectiva，Architect:
+* .net core.
 ----
 
 **PROJECTS**
