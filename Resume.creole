@@ -41,8 +41,8 @@
 *　　美团云期间　：云主机（Python）、调度服务(Python，Go)
 *　　基础平台期间：IAM（Go），服务底层通信框架（C++）
 
-　　2019年至今，就职于Objectiva，Architect
-*　　Application Team.
+　　2019年至今，就职于Objectiva，Architect：
+*　　.net core
 
 　　荣誉证书：https://github.com/xuyouchun/myself/wiki/Certificates
 
