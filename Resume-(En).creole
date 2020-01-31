@@ -5,7 +5,7 @@
 * **Name:** Kevin Y Xu ( XuYouChun )
 * **Birth:** August 1979 in Shandong province, Male.
 * **Education:** Bachelor, Jinan university, Materials Science, 1998-2003.
-* **Experience:** 15 years, Meituan Company, senior technical expert.
+* **Experience:** 16 years, Seismic (Foreign company), Architect.
 * **Be proficient in:** C/C#/C++, Algorithm, Data structure, System design, Compilation principle.
 * **Be good at:** Java/Python/Object C/Go, Web, Cloud, Internet, Linux kernel.
 * **Phone/Email:** 13717674043  xuyc1979@qq.com
@@ -39,8 +39,8 @@
 * Period of cloud service: Cloud virtual machine (Python), Scheduling service (Python, Go).
 * Period of Base platform: IAM (Go), Service communication framework (C++).
 
-**2019-now**, working for Objectiva，Architect:
-* .net core.
+**2019-now**, working for Seismic，Architect:
+* .net core. C++
 ----
 
 **PROJECTS**
