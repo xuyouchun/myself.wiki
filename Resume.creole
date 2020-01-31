@@ -42,7 +42,7 @@
 *　　基础平台期间：IAM（Go），服务底层通信框架（C++）
 
 　　2019年至今，就职于Seismic，Architect：
-*　　.net core
+*　　.Net core, C++
 
 　　荣誉证书：https://github.com/xuyouchun/myself/wiki/Certificates
 
