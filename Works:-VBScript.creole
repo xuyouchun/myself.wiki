@@ -10,6 +10,8 @@
 
 　　代 码 量：3万余行
 
+　　源码地址：https://github.com/xuyouchun/service_fairy/tree/master/Common/Common.Script/VbScript
+
 ----
 
 * 用C#语言实现了VBScript的全部语法，其中涉及到编译原理、算法与数据结构、架构等若干知识，具体如下：
